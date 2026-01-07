@@ -1,0 +1,1161 @@
+1] Categories
+				Mobile Phones
+				Televisions
+				Laptops & Computers
+				Home Appliances
+				Cameras                          https://www.ubuy.co.in/search/?ref_p=ser_tp&q=ASUS+VivoBook+15
+				
+2] Sub Categories
+	
+Mobile Phones      
+						Android Phones
+						iPhones
+						Gaming Phones
+Televisions
+						Smart TVs
+						Android TVs
+						4k Ultra HD TVs
+Laptops & Computers
+						Gaming Laptops
+						Student / Business Laptops
+						Chromebooks
+Home Appliances
+						Air Conditioners
+						Refrigerators
+						Washing Machines
+Cameras
+						DSLR Cameras
+						Mirrorless Cameras
+						Handycam
+
+
+			
+3] Products
+	1] Mobile Phones   
+						1] Android Phones
+
+	Product 1: Samsung Galaxy S23 Ultra
+		pro_name: Samsung Galaxy S23 Ultra 5G
+		brand: Samsung
+		highlights: 200MP Camera, 12GB RAM, Snapdragon 8 Gen 2
+		description: Samsung Galaxy S23 Ultra with 6.8-inch AMOLED display, 5000mAh battery, 120Hz refresh rate, and S-Pen support. Premium design with IP68 rating.
+		meta_title: Buy Samsung Galaxy S23 Ultra 5G Online at Best Price
+		meta_keywords: Samsung Galaxy S23, S23 Ultra, 5G Phone, Samsung Android, flagship phone
+		meta_desc: Shop Samsung Galaxy S23 Ultra with 200MP camera, Snapdragon processor & long battery life at best price.
+		pro_image: samsung-s23-ultra.jpg
+		gallery_image: samsung-s23-ultra-1.jpg,samsung-s23-ultra-2.jpg,samsung-s23-ultra-3.jpg
+		stock: 20
+		mrp: 129999
+		selling_price: 114999
+
+	Product 2: OnePlus 12
+		pro_name: OnePlus 12 5G
+		brand: OnePlus
+		highlights: 16GB RAM, 5400mAh Battery, Hasselblad Camera
+		description: Experience performance with OnePlus 12 featuring AMOLED display, Snapdragon 8 Gen 3 chipset, and 100W SuperVOOC charging.
+		meta_title: OnePlus 12 5G - Performance Meets Elegance
+		meta_keywords: OnePlus 12, Android Flagship, OnePlus 5G Phone
+		meta_desc: Buy OnePlus 12 5G with top-notch performance and Hasselblad-powered camera setup.
+		pro_image: oneplus-12.jpg
+		gallery_image: oneplus-12-1.jpg,oneplus-12-2.jpg,oneplus-12-3.jpg
+		stock: 35
+		mrp: 69999
+		selling_price: 64999
+
+	Product 3: Xiaomi 13 Pro
+		pro_name: Xiaomi 13 Pro 5G
+		brand: Xiaomi
+		highlights: Leica Camera, 12GB RAM, Curved Display
+		description: Xiaomi 13 Pro with Snapdragon 8 Gen 2, 120W fast charging, WQHD+ AMOLED display and flagship-grade camera system.
+		meta_title: Xiaomi 13 Pro 5G with Leica Camera
+		meta_keywords: Xiaomi 13 Pro, Android Mobile, Leica Camera
+		meta_desc: Shop Xiaomi 13 Pro for high-end performance and photography with Leica-powered camera.
+		pro_image: xiaomi-13-pro.jpg
+		gallery_image: xiaomi-13-pro-1.jpg,xiaomi-13-pro-2.jpg,xiaomi-13-pro-3.jpg
+		stock: 15
+		mrp: 79999
+		selling_price: 72999
+
+	Product 4: Samsung GT 6
+		pro_name: Samsung GT 6 5G
+		brand: Samsung
+		highlights: Snapdragon 8s Gen 3, 5500mAh Battery, 120Hz AMOLED
+		description: Samsung GT 6 is packed with flagship-level specs at a mid-range price. Great for gaming and multimedia.
+		meta_title: Samsung GT 6 5G - Flagship Killer Phone
+		meta_keywords: Samsung GT 6, Android Phone, Gaming Mobile
+		meta_desc: Buy Samsung GT 6 online with Snapdragon 8s Gen 3 and massive battery at an affordable price.
+		pro_image: Samsung-gt6.jpg
+		gallery_image: Samsung-gt6-1.jpg,Samsung-gt6-2.jpg,Samsung-gt6-3.jpg
+		stock: 25
+		mrp: 39999
+		selling_price: 35999
+
+	Product 5: Google Pixel 8 Pro
+		pro_name: Google Pixel 8 Pro
+		brand: Google
+		highlights: Google Tensor G3, AI Camera, Clean Android
+		description: Pixel 8 Pro offers top-class AI features, unmatched camera, and fastest Android updates with excellent design.
+		meta_title: Google Pixel 8 Pro - Best AI Android Experience
+		meta_keywords: Pixel 8 Pro, Google Pixel, Android AI Mobile
+		meta_desc: Buy Google Pixel 8 Pro with AI camera, stunning design and clean Android experience.
+		pro_image: pixel-8-pro.jpg
+		gallery_image: pixel-8-pro-1.jpg,pixel-8-pro-2.jpg,pixel-8-pro-3.jpg
+		stock: 18
+		mrp: 99999
+		selling_price: 89999
+		
+		
+			2] iPhones
+
+
+	Product 1: iPhone 15 Pro Max
+		pro_name: Apple iPhone 15 Pro Max
+		brand: Apple
+		highlights: A17 Pro Chip, Titanium Body, 48MP Camera
+		description: Apple iPhone 15 Pro Max with 6.7-inch Super Retina XDR Display, 5x Telephoto Zoom, USB-C, and advanced performance with A17 Pro chip.
+		meta_title: Buy Apple iPhone 15 Pro Max Online - Latest iPhone
+		meta_keywords: iPhone 15 Pro Max, Apple iPhone, A17 Chip, iPhone USB-C
+		meta_desc: Purchase the new iPhone 15 Pro Max featuring A17 Pro chip, Titanium body and USB-C. Now available online at the best price.
+		pro_image: iphone-15-pro-max.jpg
+		gallery_image: iphone-15-pro-max-1.jpg,iphone-15-pro-max-2.jpg,iphone-15-pro-max-3.jpg
+		stock: 20
+		mrp: 159900
+		selling_price: 149999
+
+	Product 2: iPhone 15
+		pro_name: Apple iPhone 15
+		brand: Apple
+		highlights: Dynamic Island, A16 Bionic Chip, 48MP Camera
+		description: iPhone 15 features Dynamic Island, advanced dual-camera setup, USB-C, and A16 chip. Sleek design and great performance.
+		meta_title: Apple iPhone 15 - Dynamic Island & USB-C
+		meta_keywords: iPhone 15, Apple USB-C iPhone, Dynamic Island
+		meta_desc: Buy iPhone 15 with stunning camera and A16 chip. Available in exciting new colors and design.
+		pro_image: iphone-15.jpg
+		gallery_image: iphone-15-1.jpg,iphone-15-2.jpg,iphone-15-3.jpg
+		stock: 30
+		mrp: 79900
+		selling_price: 74999
+
+	Product 3: iPhone 14
+		pro_name: Apple iPhone 14
+		brand: Apple
+		highlights: A15 Bionic Chip, 6.1” Display, Ceramic Shield
+		description: Apple iPhone 14 with 12MP dual camera, crash detection, improved battery life, and superfast 5G performance.
+		meta_title: iPhone 14 - Fast, Safe and Beautiful
+		meta_keywords: iPhone 14, Apple iPhone 14 Specs, Buy iPhone Online
+		meta_desc: Explore iPhone 14 with A15 chip and best-in-class safety features. Fast delivery and secure shopping.
+		pro_image: iphone-14.jpg
+		gallery_image: iphone-14-1.jpg,iphone-14-2.jpg,iphone-14-3.jpg
+		stock: 25
+		mrp: 69900
+		selling_price: 64999
+
+	Product 4: iPhone 13
+		pro_name: Apple iPhone 13
+		brand: Apple
+		highlights: A15 Chip, 6.1” Super Retina XDR, Dual Camera
+		description: iPhone 13 offers superb performance and battery life. Packed with features and classic iPhone design.
+		meta_title: Apple iPhone 13 - Value iPhone with Great Performance
+		meta_keywords: iPhone 13, Apple iPhone Offers, Buy iPhone 13
+		meta_desc: Buy iPhone 13 at an affordable price. Long battery life and fast performance with A15 Bionic chip.
+		pro_image: iphone-13.jpg
+		gallery_image: iphone-13-1.jpg,iphone-13-2.jpg,iphone-13-3.jpg
+		stock: 40
+		mrp: 59900
+		selling_price: 54999
+
+	Product 5: 	iPhone 16 
+		pro_name: Apple iPhone 16
+		brand: Apple
+		highlights: A18 Bionic (3 nm), 48 MP Fusion camera, Action Button, Apple Intelligence, USB-C
+		description: 6.1 inch Super Retina XDR OLED display (up to 2,000 nits), aluminium frame, IP68 water resistance. Dual camera: 48 MP main + 12 MP ultrawide with macro. Includes Action Button for camera or flashlight control. 
+		meta_title: Apple iPhone 16 – 6.1″ OLED, A18 Bionic, Action Button
+		meta_keywords: iPhone 16, Apple iPhone 2024, A18 chip, 48 MP camera, Action Button
+		meta_desc: Buy iPhone 16 online—features 48 MP Fusion camera, A18 processor, Action Button & Apple Intelligence on iOS 18.
+		pro_image: iphone-16.jpg
+		gallery_image: iphone-16-1.jpg,iphone-16-2.jpg,iphone-16-3.jpg
+		stock: 30
+		mrp: 79990
+		selling_price: 74999
+
+			3] Gaming Phones
+	Product 1: ASUS ROG Phone 8 Pro
+		pro_name: ASUS ROG Phone 8 Pro
+		brand: ASUS
+		highlights: Snapdragon 8 Gen 3, 165Hz AMOLED, AirTriggers, 5500mAh battery
+		description: Specially designed for hardcore gaming with advanced cooling system, gaming triggers, AMOLED 165Hz display, and customizable RGB lighting. Perfect for competitive mobile gaming.
+		meta_title: ASUS ROG Phone 8 Pro – Ultimate Gaming Beast
+		meta_keywords: ROG Phone, ASUS Gaming Phone, Mobile Gaming, Snapdragon 8 Gen 3
+		meta_desc: Get the best gaming experience with ASUS ROG Phone 8 Pro – extreme performance, 165Hz display & pro-level controls.
+		pro_image: rog-phone-8-pro.jpg
+		gallery_image: rog-8-1.jpg,rog-8-2.jpg,rog-8-3.jpg
+		stock: 18
+		mrp: 109999
+		selling_price: 99999
+
+	Product 2: Nubia RedMagic 9 Pro
+		pro_name: Nubia RedMagic 9 Pro
+		brand: Nubia
+		highlights: 6.8" AMOLED 120Hz, Snapdragon 8 Gen 3, Built-in Cooling Fan
+		description: A true gaming phone with RGB fan, touch shoulder triggers, Game Space UI, and long-lasting 6500mAh battery with fast charging.
+		meta_title: Nubia RedMagic 9 Pro – Cooling Fan & Performance
+		meta_keywords: RedMagic 9 Pro, Gaming Phone, Mobile Gamer, Shoulder Trigger
+		meta_desc: Buy RedMagic 9 Pro for best cooling, 120Hz display and performance. Built for battle royale lovers.
+		pro_image: redmagic-9-pro.jpg
+		gallery_image: redmagic9-1.jpg,redmagic9-2.jpg,redmagic9-3.jpg
+		stock: 20
+		mrp: ₹74999
+		selling_price: ₹69999
+
+	Product 3: iQOO 12 5G
+		pro_name: iQOO 12 5G
+		brand: iQOO
+		highlights: Snapdragon 8 Gen 3, 144Hz AMOLED, Vibration Triggers
+		description: Flagship-level phone with strong gaming performance, gaming-centric design, 120W fast charging and advanced touch response rate.
+		meta_title: iQOO 12 – Gaming & Performance in One
+		meta_keywords: iQOO 12, Gaming Phone, Snapdragon 8 Gen 3, 144Hz
+		meta_desc: Buy iQOO 12 with top-tier performance and gaming enhancements. A true flagship killer.
+		pro_image: iqoo-12.jpg
+		gallery_image: iqoo-12-1.jpg,iqoo-12-2.jpg,iqoo-12-3.jpg
+		stock: 22
+		mrp: ₹57999
+		selling_price: ₹52999
+
+	Product 4: Poco F6 Pro
+		pro_name: Poco F6 Pro
+		brand: Poco
+		highlights: Snapdragon 8 Gen 2, 120Hz AMOLED, LiquidCool 2.0
+		description: Affordable gaming smartphone with flagship-level chipset, AMOLED panel, and gaming-focused cooling system.
+		meta_title: Poco F6 Pro – Budget Gaming Beast
+		meta_keywords: Poco Gaming Phone, Poco F6, Snapdragon 8 Gen 2, LiquidCool
+		meta_desc: Play non-stop with Poco F6 Pro. Experience flagship gaming at half the price with Snapdragon 8 Gen 2.
+		pro_image: poco-f6-pro.jpg
+		gallery_image: poco-f6-1.jpg,poco-f6-2.jpg,poco-f6-3.jpg
+		stock: 30
+		mrp: ₹42999
+		selling_price: ₹38999
+
+	Product 5: Samsung GT 7 Pro 
+		pro_name: Samsung GT-7 Pro
+		brand: Samsung
+		highlights: Snapdragon 8 Elite, 6.78″ AMOLED 120 Hz, 7000 mAh battery, 150W fast charge, IP68
+		Description: It features a very powerful Snapdragon8Elite SoC along with a 6.78″ AMOLED 120Hz screen and advanced features like Wi-Fi7, stereo speakers. The 7000mAh battery and 150W fast charging features are known for their excellent thermal performance.
+		meta_title: Samsung GT 7 Pro India – 150W & 7000 mAh Gaming Phone
+		meta_keywords: Samsung GT 7 Pro, Snapdragon 8 Elite, 7000 mAh, 120 Hz, Gaming Phone India
+		meta_desc: Buy Samsung GT 7 Pro with Snapdragon 8 Elite, huge battery, 120 Hz AMOLED & fast charging in India.
+		pro_image: Samsung-gt7-pro.jpg
+		gallery_image: Samsung-gt7-pro-1.jpg, Samsung-gt7-pro-2.jpg, Samsung-gt7-pro-3.jpg
+		stock: 20
+		mrp: ₹48999
+		selling_price: ₹45999
+
+
+		2] Televisions
+					1] Smart TVs
+	Product 1
+		pro_name: Samsung Neo QLED  Smart TV (55")
+		brand: Samsung
+		highlights: Neo QLED Quantum Dot, Vision AI, , 120 Hz
+		description: Samsung’s Vision AI-powered Neo QLED  television with glare-free screen, wide color gamut and premium brightness. Smart Tizen OS with AI upscaling.
+		meta_title: Samsung Neo QLED  Smart TV with Vision AI
+		meta_keywords: Samsung Neo QLED , Vision AI TV, Smart TV India
+		meta_desc: Experience Samsung Neo QLED  Smart TV with Vision AI and 120 Hz refresh rate—smart visuals in India.
+		pro_image: samsung-neo-qled-55.jpg
+		gallery_image: neo-qled-1.jpg,neo-qled-2.jpg,neo-qled-3.jpg
+		stock: 40
+		mrp: ₹89990
+		selling_price: ₹84999
+
+	Product 2
+		pro_name: Hisense U8QG 55" QLED Android  Smart TV
+		brand: Hisense
+		highlights: QLED, Full Array Dimming, 120 Hz, Dolby Vision & Atmos
+		description: Hisense’s award-winning U8QG delivers ultra-bright HDR performance, accurate colors, low input lag, and fluid performance ideal for  gaming and streaming.
+		meta_title: Hisense U8QG 55″ QLED  Smart Google TV
+		meta_keywords: Hisense U8QG, QLED , gaming TV India, Google TV
+		meta_desc: Shop Hisense U8QG 55″  QLED Smart TV with HDR, 120 Hz & low lag for immersive viewing.
+		pro_image: hisense-u8qg-55.jpg
+		gallery_image: u8qg-1.jpg,u8qg-2.jpg,u8qg-3.jpg
+		stock: 20
+		mrp: ₹110000
+		selling_price: ₹105000
+
+	Product 3
+		pro_name: LG G5 OLED  Smart TV (55")
+		brand: LG
+		highlights: OLED, Alpha11 Gen2, 165 Hz, Dolby Vision IQ, webOS
+		description: Premium OLED TV with ultra-deep blacks, faster refresh, real-time image optimization via Alpha11 Gen2 and immersive Dolby Vision IQ visuals.
+		meta_title: LG G5 OLED  OLED Smart TV, 165 Hz & webOS
+		meta_keywords: LG G5 OLED, OLED gaming TV, Dolby Vision IQ TV
+		meta_desc: LG G5 OLED  Smart TV with Alpha11 Gen2 processor, 165 Hz and premium picture quality.
+		pro_image: lg-g5-oled-55.jpg
+		gallery_image: lg-g5-1.jpg,lg-g5-2.jpg,lg-g5-3.jpg
+		stock: 15
+		mrp: ₹280000
+		selling_price: ₹269999
+
+	Product 4
+		pro_name: Panasonic TH-43MX660DX 43″ Android  Smart TV
+		brand: Panasonic
+		highlights:  UHD, Google TV, Dolby Audio
+		description: Panasonic’s compact 43″ Google TV offering great visuals with Dolby Audio support and slim bezel design. Excellent value in sub‑₹40k range.
+		meta_title: Panasonic 43″  Google TV – Dolby Audio & Android
+		meta_keywords: Panasonic 43MX660DX,  Google TV, Smart TV India
+		meta_desc: Shop Panasonic 43MTV  Google TV with Dolby Audio—best compact Android TV under ₹40k.
+		pro_image: panasonic-43-.jpg
+		gallery_image: panasonic-43-1.jpg,panasonic-43-2.jpg,panasonic-43-3.jpg
+		stock: 25
+		mrp: ₹35999
+		selling_price: ₹32499
+		
+	Product 5: 
+		pro_name: TCL  Ultra HD Smart LED TV
+		brand: TCL
+		highlights:  Ultra HD, Android TV, Google Assistant, HDR 10, 24W Speakers
+		description: TCL 43P615 delivers immersive  Ultra HD visuals with Android TV features including Google Play Store, built-in Chromecast, voice control with Google Assistant, HDR 10 support, and powerful 24W stereo speakers.
+		meta_title: Buy TCL 43P615  Ultra HD Smart TV Online
+		meta_keywords: TCL 43-inch TV,  Smart Android TV, TCL LED TV, HDR 10, TCL 43P615
+		meta_desc: Explore TCL 43P615  Ultra HD Smart Android TV with voice control, HDR 10, and immersive picture quality. Order online now.
+		pro_image: tcl-43p615.jpg
+		gallery_image: tcl-43p615-1.jpg, tcl-43p615-2.jpg, tcl-43p615-3.jpg
+		stock: 25
+		mrp: 36999
+		selling_price: 29999
+		
+			2] Android TVs
+	Product 1: 
+		pro_name: OnePlus Full HD Android TV
+		brand: OnePlus
+		highlights: Full HD, Android TV, Dolby Audio, Bezel-less
+		description: 43" Full HD display, Android TV 9.0, 20W Dolby Audio speakers, Google Assistant, Chromecast built-in.
+		meta_title: Buy OnePlus 43Y1 Android TV Online
+		meta_keywords: OnePlus TV, Android TV, Full HD TV, Smart TV
+		meta_desc: Shop OnePlus 43Y1 Android Smart TV with Full HD display and Dolby Audio.
+		pro_image: oneplus-43y1.jpg
+		gallery_image: oneplus-43y1-1.jpg, oneplus-43y1-2.jpg, oneplus-43y1-3.jpg
+		stock: 30
+		mrp: 29999
+		selling_price: 24999			
+		
+	Product 2: 
+		pro_name: Sony Bravia Android TV
+		brand: Sony
+		highlights:  UHD, Google TV, X1 Processor, Alexa Support
+		description: 43"  Ultra HD with Android TV, Sony X1 Processor, HDR, Google Assistant & Alexa compatible.
+		meta_title: Sony Bravia  Android TV KD-43X7
+		meta_keywords: Sony Bravia TV, Android Smart TV,  Sony TV
+		meta_desc: Buy Sony Bravia 43-inch  Android TV with Alexa and Google TV.
+		pro_image: sony-kd43x7.jpg
+		gallery_image: sony-kd43x7-1.jpg, sony-kd43x7-2.jpg, sony-kd43x7-3.jpg
+		stock: 20
+		mrp: 59999
+		selling_price: 47999
+
+	Product 3: Xiaomi Mi TV 5X 43-inch  Android TV
+		pro_name: Xiaomi Android TV
+		brand: Xiaomi
+		highlights:  HDR, Android 10, Dolby Vision, PatchWall
+		description:  Android Smart TV with Dolby Vision, HDR10+, PatchWall UI, and Google Assistant.
+		meta_title: Buy Mi TV 5X 43-inch  Android TV
+		meta_keywords: Mi Android TV, Xiaomi Smart TV,  TV
+		meta_desc: Mi TV 5X with Dolby Vision and Android 10 OS.
+		pro_image: mi-tv-5x.jpg
+		gallery_image: mi-tv-5x-1.jpg, mi-tv-5x-2.jpg, mi-tv-5x-3.jpg
+		stock: 35
+		mrp: 44999
+		selling_price: 34999
+
+	Product 4: Samsung Smart TV  43-inch Android TV
+		pro_name: Samsung Android TV
+		brand: Samsung
+		highlights: , Dolby Vision, Dolby Atmos, Android 10
+		description: 43"  Smart Android TV with Dolby Vision, Dolby Atmos, Google Assistant and Voice Control.
+		meta_title: Samsung 43-inch  Android TV
+		meta_keywords: Samsung TV, Android TV, Dolby Vision TV
+		meta_desc: Samsung Smart TV with  resolution and Android OS.
+		pro_image: Samsung--tv.jpg
+		gallery_image: Samsung--1.jpg, Samsung--2.jpg, Samsung--3.jpg
+		stock: 28
+		mrp: 37999
+		selling_price: 31999
+
+	Product 5: 
+		pro_name: Lg Android TV
+		brand: Lg
+		highlights: Android TV, Dolby Vision, HDR10, 30W Soundbar
+		description:  Android TV with HDR10, Dolby Vision, DTS Studio Sound, and built-in 30W Soundbar.
+		meta_title: Lg ZX Pro Android TV 43-inch 
+		meta_keywords: Lg Android TV,  TV, Smart TV India
+		meta_desc: Lg ZX Pro with Android OS, Dolby Vision, and 30W Soundbar.
+		pro_image: moto-zxpro.jpg
+		gallery_image: moto-zxpro-1.jpg, moto-zxpro-2.jpg, moto-zxpro-3.jpg
+		stock: 18
+		mrp: 39999
+		selling_price: 33999
+
+
+				3] 4k Ultra HD TV
+	Product 1: Samsung Crystal 4K UHD UA43AUE60AKLXL
+		pro_name: Samsung Crystal 4K UHD TV
+		brand: Samsung
+		highlights: Crystal Processor 4K, HDR, Voice Assistants
+		description: 43" 4K UHD Smart TV with Crystal Processor 4K, HDR10+, and Bixby/Alexa/Google Assistant support.
+		meta_title: Samsung 43-inch Crystal 4K UHD Smart TV
+		meta_keywords: Samsung TV, 4K UHD TV, Smart TV 43-inch
+		meta_desc: Buy Samsung Crystal 4K UHD Smart TV with HDR10+ support and voice assistant integration.
+		pro_image: samsung-crystal-43.jpg
+		gallery_image: samsung-crystal-43-1.jpg, samsung-crystal-43-2.jpg
+		stock: 35
+		mrp: 42999
+		selling_price: 35999
+
+	Product 2: Samsung The Frame 4K UHD QA43LS03AAKLXL
+		pro_name: Samsung The Frame 43-inch 4K TV
+		brand: Samsung
+		highlights: Art Mode, 4K QLED, Alexa Built-in
+		description: 4K UHD QLED display with Art Mode, customizable bezels, Quantum Processor 4K, and Alexa built-in.
+		meta_title: Samsung The Frame 43" 4K UHD QLED TV
+		meta_keywords: Samsung The Frame, QLED TV, Smart TV, Art Mode
+		meta_desc: Samsung The Frame 4K UHD QLED Smart TV with art mode and Alexa.
+		pro_image: samsung-frame-43.jpg
+		gallery_image: samsung-frame-1.jpg, samsung-frame-2.jpg
+		stock: 18
+		mrp: 74999
+		selling_price: 62999
+
+	Product 3: LG UQ 43-inch 4K UHD Smart TV
+		pro_name: LG UQ 4K UHD  TV
+		brand: LG
+		highlights: AI Sound, WebOS, 4K Upscaling
+		description: 43-inch 4K UHD TV with α5 Gen5 AI Processor, ThinQ AI, and HDR10 Pro for immersive experience.
+		meta_title: LG UQ7500 4K UHD Smart LED TV
+		meta_keywords: LG Smart TV, 4K LG TV, WebOS TV
+		meta_desc: LG 4K UHD TV with AI Sound and Gen5 AI Processor.
+		pro_image: lg-uq7500.jpg
+		gallery_image: lg-uq7500-1.jpg, lg-uq7500-2.jpg
+		stock: 30
+		mrp: 44999
+		selling_price: 37999
+
+
+	Product 4: LG NanoCell 43NANO75SQA 4K TV
+		pro_name: LG NanoCell 4K TV
+		brand: LG
+		highlights: NanoCell Display, 4K HDR, AI Brightness
+		description: 43-inch NanoCell 4K TV with α5 Gen5 AI Processor, AI Brightness Control, and WebOS.
+		meta_title: LG NanoCell 43-inch 4K UHD Smart TV
+		meta_keywords: LG NanoCell, Smart TV, 4K LG TV
+		meta_desc: LG 4K UHD Smart NanoCell TV with HDR and AI-powered brightness.
+		pro_image: lg-nanocell-43.jpg
+		gallery_image: lg-nanocell-1.jpg, lg-nanocell-2.jpg
+		stock: 22
+		mrp: 56999
+		selling_price: 49999
+
+	Product 5: Xiaomi Mi TV 5X 55-inch 4K Android TV
+		pro_name: Xiaomi Mi 4K UHD TV
+		brand: Xiaomi
+		highlights: Dolby Vision, HDR10+, 30W Speakers
+		description: 55" 4K Smart TV with Android 10, Dolby Vision, HDR10+, PatchWall, and powerful 30W audio.
+		meta_title: Xiaomi Mi TV 5X 55-inch 4K TV
+		meta_keywords: Xiaomi 4K TV, Mi TV 55 inch, Android TV
+		meta_desc: Mi TV 5X with Dolby Vision, Android TV and PatchWall.
+		pro_image: mi-tv5x-55.jpg
+		gallery_image: mi-tv5x-1.jpg, mi-tv5x-2.jpg
+		stock: 20
+		mrp: 54999
+		selling_price: 44999
+
+		3]Laptops & Computers
+								1] Gaming Laptops
+		
+	Product 1: ASUS ROG Zephyrus M16
+		pro_name: ASUS ROG Zephyrus M16 (GU604)
+		brand: ASUS
+		highlights: Intel i9 13th Gen, RTX 4080, Nebula Display
+		description: 16" QHD display with 240Hz refresh rate, mini-LED, RTX 4080, for high-end creators and gamers.
+		meta_title: Zephyrus M16 RTX 4080
+		meta_keywords: Zephyrus M16, RTX 4080, i9 gaming laptop
+		meta_desc: Premium gaming with top-end GPU, display, and cooling from ASUS.
+		pro_image: asus-zephyrus-m16.jpg
+		gallery_image: m16-1.jpg, m16-2.jpg
+		stock: 5
+		mrp: 279999
+		selling_price: 254999
+		
+	Product 2: Dell Alienware x14
+		pro_name: Dell Alienware x14 R1
+		brand: Dell
+		highlights: Intel i7 12th Gen, RTX 3050, 144Hz
+		description: Ultra-slim 14-inch gaming laptop with high-performance i7 processor, RTX 3050, and Alienware Command Center.
+		meta_title: Alienware x14 Slim Gaming Laptop
+		meta_keywords: Alienware, ultra-slim gaming, RTX laptop
+		meta_desc: Alienware x14 offers sleek performance with RTX graphics in a compact size.
+		pro_image: alienware-x14.jpg
+		gallery_image: alien-x14-1.jpg, alien-x14-2.jpg
+		stock: 9
+		mrp: 159999
+		selling_price: 139999
+
+	Product 3: Lenovo LOQ Gaming Laptop
+		pro_name: Lenovo LOQ 15APH8
+		brand: Lenovo
+		highlights: AMD Ryzen 7 7840HS, RTX 4060, 144Hz
+		description: Latest gaming machine from Lenovo LOQ series featuring Ryzen 7, NVIDIA RTX 4060 and advanced cooling.
+		meta_title: Lenovo LOQ Gaming Laptop with RTX 4060
+		meta_keywords: Lenovo LOQ, Ryzen 7, RTX 4060
+		meta_desc: Lenovo LOQ 15APH8 delivers next-gen gaming with AMD Ryzen and RTX graphics.
+		pro_image: lenovo-loq.jpg
+		gallery_image: loq-1.jpg, loq-2.jpg
+		stock: 13
+		mrp: 119999
+		selling_price: 105999
+		
+	Product : HP Pavilion Gaming 15
+		pro_name: HP Pavilion Gaming 15-ec2004AX
+		brand: HP
+		highlights: AMD Ryzen 5, GTX 1650, Micro-edge Display
+		description: 15.6-inch Gaming Laptop with Ryzen 5 5600H, GTX 1650 graphics, and long battery life.
+		meta_title: HP Pavilion GTX Gaming Laptop
+		meta_keywords: HP Gaming Laptop, Ryzen Gaming
+		meta_desc: Pavilion Gaming laptop by HP with solid entry-level performance.
+		pro_image: hp-pavilion-gaming15.jpg
+		gallery_image: pavilion15-1.jpg, pavilion15-2.jpg
+		stock: 24
+		mrp: 71999
+		selling_price: 63999
+				
+	Product 5: ASUS TUF Dash F15
+		pro_name: ASUS TUF Dash F15 (2022)
+		brand: ASUS
+		highlights: Intel Core i5 12th Gen, RTX 3050
+		description: Slim and lightweight 15.6" gaming laptop with 12th Gen i5, RTX 3050, and Thunderbolt 4.
+		meta_title: ASUS Dash F15 Gaming
+		meta_keywords: ASUS slim gaming laptop, RTX 3050, Dash series
+		meta_desc: High-performance in a slim body with the ASUS Dash F15.
+		pro_image: asus-dash-f15.jpg
+		gallery_image: dashf15-1.jpg, dashf15-2.jpg
+		stock: 22
+		mrp: 99999
+		selling_price: 87999
+		
+								2] Student Laptops
+	Product 1: Lenovo IdeaPad Slim 3 (2023)
+		pro_name: Lenovo IdeaPad Slim 3 11th Gen Intel i3
+		brand: Lenovo
+		highlights: 15.6" FHD, i3-1115G4, 8GB RAM, 512GB SSD
+		description: Lightweight laptop ideal for students with fast SSD and smooth multitasking.
+		meta_title: Lenovo Slim 3 i3 Laptop
+		meta_keywords: Lenovo, Student laptop, Slim 3, i3 SSD
+		meta_desc: Budget-friendly Lenovo laptop for everyday study and use.
+		pro_image: lenovo-slim3-i3.jpg
+		gallery_image: slim3-1.jpg, slim3-2.jpg
+		stock: 20
+		mrp: 45999
+		selling_price: 39999
+
+	Product 2:Lenovo ThinkBook 15 G2
+		pro_name: Lenovo ThinkBook 15 G2 Intel i5 11th Gen
+		brand: Lenovo
+		highlights: 15.6" FHD, 8GB RAM, 512GB SSD, Fingerprint Sensor
+		description: Stylish and secure business-class laptop suitable for students.
+		meta_title: Lenovo ThinkBook i5 Laptop
+		meta_keywords: Lenovo i5 laptop, Student ThinkBook
+		meta_desc: Slim business-ready laptop great for education and home use.
+		pro_image: lenovo-thinkbook15.jpg
+		gallery_image: thinkbook15-1.jpg, thinkbook15-2.jpg
+		stock: 10
+		mrp: 62999
+		selling_price: 56999								
+		
+	Product 3: HP 15s Intel i3 12th Gen
+		pro_name: HP 15s Intel i3 12th Gen
+		brand: HP
+		highlights: 15.6" FHD, 8GB RAM, 512GB SSD, Windows 11
+		description: Fast and responsive laptop for online classes and projects.
+		meta_title: HP 15s i3 12th Gen Student Laptop
+		meta_keywords: HP 15s, i3 laptop, Student use
+		meta_desc: Simple, elegant and powerful for daily student needs.
+		pro_image: hp-15s-i3.jpg
+		gallery_image: hp15s-1.jpg, hp15s-2.jpg
+		stock: 25
+		mrp: 47999
+		selling_price: 42999
+		
+	Product 4:  Dell Inspiron 15 i3 12th Gen
+		pro_name: Dell Inspiron 15 i3 12th Gen
+		brand: Dell
+		highlights: 15.6" FHD, 8GB RAM, 512GB SSD, Windows 11
+		description: Reliable Dell student laptop with great battery life.
+		meta_title: Dell Inspiron i3 12th Gen Laptop
+		meta_keywords: Dell student laptop, Inspiron i3
+		meta_desc: Daily computing tasks made smooth and simple.
+		pro_image: dell-inspiron15.jpg
+		gallery_image: inspiron15-1.jpg, inspiron15-2.jpg
+		stock: 15
+		mrp: 48999
+		selling_price: 43999
+	
+	
+	
+	Product 5:  ASUS VivoBook 15 (2023)
+		pro_name: ASUS VivoBook 15 Intel Core i3 12th Gen
+		brand: ASUS
+		highlights: 15.6" FHD, 8GB RAM, 512GB SSD
+		description: Perfect everyday student laptop with modern design and fast boot.
+		meta_title: ASUS VivoBook i3 Student Laptop
+		meta_keywords: ASUS VivoBook, i3, student laptop
+		meta_desc: Affordable ASUS laptop with all-round student performance.
+		pro_image: asus-vivobook15.jpg
+		gallery_image: vivobook15-1.jpg, vivobook15-2.jpg
+		stock: 17
+		mrp: 44999
+		selling_price: 40999
+
+							3] Chromebooks
+	Product 1: Lenovo Chromebook Plus 14
+		pro_name: Lenovo Chromebook Plus 14 (MediaTek Kompanio Ultra 910)
+		brand: Lenovo
+		highlights: MediaTek Kompanio Ultra 910, 14″ 1920×1200 OLED, 16 GB RAM, Dolby Atmos, Wi‑Fi 7
+		description: This Chromebook features Google AI capabilities, superb battery life (~17 hrs), quad Dolby Atmos speakers, lightweight form, and USB‑C charging. 
+		meta_title: Lenovo Chromebook Plus 14 – OLED, AI, Long Battery
+		meta_keywords: Lenovo Chromebook Plus, MediaTek Kompanio Ultra 910, OLED Chromebook, Chrome OS
+		meta_desc: Lenovo Chromebook Plus 14 with AI features, OLED display and long battery life – perfect for students and productivity.
+		pro_image: lenovo-chromebook-plus14.jpg
+		gallery_image: lenovo-plus14-1.jpg,lenovo-plus14-2.jpg,lenovo-plus14-3.jpg
+		stock: 15
+		mrp: 61990
+		selling_price: 57999
+
+
+	
+	Product 2: HP Chromebook 15a-na0008TU
+		pro_name: HP Chromebook 15a‑na0008TU (Celeron N4500)
+		brand: HP
+		highlights: Intel Celeron N4500, 15.6″ HD (1366×768), 4 GB RAM, 128 GB eMMC
+		description: Entry-level student Chromebook popular in India, around ₹20,990 for basic tasks and schooling. 
+		meta_title: HP Chromebook 15a 15.6″ – Budget Student Chromebook
+		meta_keywords: HP Chromebook 15a, budget Chromebook, student use
+		meta_desc: Affordable HP Chromebook 15a with essential specs perfect for online classes and browsing.
+		pro_image: hp-chromebook-15a.jpg
+		gallery_image: hp-chromebook-15a-1.jpg,hp-chromebook-15a-2.jpg
+		stock: 30
+		mrp: 20990
+		selling_price: 19499
+	
+	
+	
+	
+	Product 3: HP Chromebook Premium 15.6″
+		pro_name: HP Chromebook Premium 15.6″ (quad-core Intel N200)
+		brand: HP
+		highlights: 15.6″ HD IPS, Intel Quad-Core N200, 4 GB RAM, 128 GB SSD, sleek design
+		description: Newer HP Chromebook “Premium” series with faster N200 chip, modern build, suited for productivity and education.
+		meta_title: HP Chromebook Premium 15.6″ – Performance Student Chromebook
+		meta_keywords: HP Chromebook Premium, Intel N200 Chromebook, 15.6″ ChromeOS
+		meta_desc: HP Chromebook Premium with quad-core N200 processor and elegant design for daily productivity.
+		pro_image: hp-chromebook-premium15.jpg
+		gallery_image: hp-premium15-1.jpg,hp-premium15-2.jpg
+		stock: 14
+		mrp: 33499
+		selling_price: 29999
+	
+	
+	
+	Product 4:  Dell Chromebook 11 (CRM3120 11.6″)
+		pro_name: Dell Chromebook 11 3120 (11.6″, Celeron N3060)
+		brand: Dell
+		highlights: Intel Celeron N3060, 11.6″ HD (1366×768), 4 GB RAM, 16 GB eMMC, 2‑in‑1 optional
+		description: Lightweight and education‑oriented Dell Chromebook used in school settings.
+		meta_title: Dell Chromebook 11 (11.6″) – Compact Student Chromebook
+		meta_keywords: Dell Chromebook 11, school Chromebook, ChromeOS 11-inch
+		meta_desc: Dell Chromebook 11 with compact form, designed for basic student use and cloud work.
+		pro_image: dell-chromebook11.jpg
+		gallery_image: dell-cb11-1.jpg,dell-cb11-2.jpg
+		stock: 22
+		mrp: 36506
+		selling_price: 34999
+	
+	
+	
+	Product 5:  ASUS Chromebook CX14 (2025)
+		pro_name: ASUS Chromebook CX14 (Intel Celeron N4500)
+		brand: ASUS
+		highlights: 14″ FHD IPS touchscreen, MIL‑STD‑810H durability, Intel Celeron N4500, 8 GB RAM, 64/128 GB eMMC
+		description: This aimed at students with rugged build, lay-flat hinge, Titan C security chip and 45W rapid charge. 
+		meta_title: ASUS Chromebook CX14 Touchscreen – Student Durability
+		meta_keywords: ASUS Chromebook CX14, IPS touchscreen Chromebook, rugged Chromebook India
+		meta_desc: ASUS CX14 Chromebook with MIL‑STD durability, 14″ FHD display and ChromeOS – ideal for students.
+		pro_image: asus-cx14.jpg
+		gallery_image: asus-cx14-1.jpg,asus-cx14-2.jpg,asus-cx14-3.jpg
+		stock: 30
+		mrp: 18990
+		selling_price: 17999
+		
+		
+	4] Home Appliances
+						1] Air Conditioners
+						
+	Product 1:  LG AI Dual Inverter Split AC (Model US‑Q19YNZE)
+		pro_name: LG 1.5 Ton 5-Star AI Dual Inverter Split AC
+		brand: LG
+		highlights: AI Convertible 6-in-1 Mode, HD Anti-Virus Filter, Ocean Black Protection, Low Noise (~31 dB)
+		description: LG’s flagship inverter split AC with AI-powered cooling, Plasmaster Ionizer, and premium durability with Copper condenser and coastal protection.
+		meta_title: LG 1.5 Ton 5-Star AI Dual Inverter Split AC
+		meta_keywords: LG Dual Inverter AC, AI Cooling, 5-Star AC India
+		meta_desc: Shop LG 1.5 Ton AI Dual Inverter Split AC for fastest cooling, energy savings & air purification.
+		pro_image: lg-1.5t-inverter.jpg
+		gallery_image: lg‑ai‑1.jpg, lg‑ai‑2.jpg, lg‑ai‑3.jpg
+		stock: 30
+		mrp: 46990
+		selling_price: 43999
+	
+	
+	
+	
+	Product 2:  Samsung AI Wind‑Free™ 1.5 Ton 3-Star AC
+		pro_name: Samsung 1.5 Ton AI Wind‑Free™ Split AC
+		brand: Samsung
+		highlights: Wind‑Free cooling, AI Auto & Welcome Cooling, SmartThings Wi‑Fi Control, Tri‑Care Filter
+		description: Samsung’s latest 2025 lineup using Wind‑Free micro-hole diffusion for soft cooling, AI‑based climate control, voice assistant compatibility, and remote SmartThings support.
+		meta_title: Samsung 1.5 Ton AI Wind‑Free™ Split AC
+		meta_keywords: Samsung Wind‑Free AC, AI Cooling AC, SmartThings AC
+		meta_desc: Explore Samsung AI Wind‑Free™ AC with smart cooling, antimicrobial filter & smart app control.
+		pro_image: samsung-ai-windfree.jpg
+		gallery_image: samsung‑windfree‑1.jpg,samsung‑windfree‑2.jpg
+		stock: 22
+		mrp: 36490
+		selling_price: 33999
+
+
+	Product 3:  
+		pro_name:Blue Star IC518YNU 1.5 Ton 5 Star Inverter Split AC
+		brand: Blue Star
+		highlights: 5 Star Rating, Inverter, Turbo Cool, Anti-corrosive
+		description: Energy-efficient inverter AC with dust filter, turbo cooling, and durable copper condenser.
+		meta_title: Blue Star 1.5 Ton 5 Star AC at Best Price
+		meta_keywords: Blue Star AC, 1.5 Ton AC, 5 Star Inverter AC
+		meta_desc: Blue Star Inverter AC with low power usage and efficient performance.
+		pro_image: bluestar-ac-1.jpg
+		gallery_image: bluestar-ac-1a.jpg,bluestar-ac-1b.jpg
+		stock: 12
+		mrp: 45990
+		selling_price: 39490
+
+
+	Product 4:  LG 1.5 Ton 4-Star Wi‑Fi Inverter AC (Model CS/CU‑NU18YKY4W)
+		pro_name: LG 1.5 Ton 4‑Star Wi‑Fi Inverter Split AC
+		brand: LG
+		highlights: Wi‑Fi Smart Control, PM2.5 Filter, AI Inverter Tech, 7-in‑1 Convertible Modes
+		description: LG’s Wi‑Fi-enabled model with Mirage app support, eco-friendly and efficient cooling for mid‑range users.
+		meta_title: LG 1.5 Ton 4‑Star Wi‑Fi Inverter AC
+		meta_keywords: LG Wi‑Fi AC, PM2.5 Filter AC, Smart Inverter AC
+		meta_desc: LG 1.5 Ton Wi‑Fi AC with 4‑Star inverter, smart app control & air purification filter.
+		pro_image: lg-wifi-inverter.jpg
+		gallery_image: lg‑wifi‑1.jpg, lg‑wifi‑2.jpg
+		stock: 28
+		mrp: 42999
+		selling_price: 39999
+	
+	
+	Product 5:   Samsung 1 Ton 3-Star Digital Inverter Split AC (AR50F12D0LHNNA)
+		pro_name: Samsung 1 Ton 3-Star Digital Inverter Split AC
+		brand: Samsung
+		highlights: Digital Inverter compressor, Convertible 5‑step modes, Copper condenser, 5-year warranty
+		description: Efficient cooling even at high temperatures (up to 58 °C), 100% copper, stabilizer-free operation, smart inverter & robust reliability.
+		meta_title: Samsung 1 Ton Digital Inverter Split AC
+		meta_keywords: Samsung 1 Ton AC, Inverter AC 3 Star, high ambient AC
+		meta_desc: Samsung 1 Ton inverter AC with convertible modes and high ambient performance.
+		pro_image: samsung-digital-inverter.jpg
+		gallery_image: samsung‑di‑1.jpg,samsung‑di‑2.jpg
+		stock: 30
+		mrp: 30490
+		selling_price: 27999		 
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						2] Refrigerators
+	Product 1:
+		pro_name: LG 260 L 3 Star Frost Free Double Door Refrigerator
+		brand: LG
+		highlights: 260 L, Inverter Compressor, 3 Star, Auto Defrost
+		description: LG's 260L double door refrigerator with smart inverter compressor offers uniform cooling, energy savings, and smart diagnosis. Suitable for medium families.
+		meta_title: Buy LG 260L 3 Star Double Door Refrigerator Online
+		meta_keywords: LG Refrigerator, 260L Fridge, Inverter Fridge, LG Double Door
+		meta_desc: Get LG 260L 3 Star double door refrigerator with smart inverter compressor at best price online.
+		pro_image: lg-260l.jpg
+		gallery_image: lg-260l-1.jpg, lg-260l-2.jpg
+		stock: 35
+		mrp: 30990
+		selling_price: 27490
+
+	
+	Product 2:  
+		pro_name: LG 190 L 4 Star Direct Cool Single Door Refrigerator
+		brand: LG
+		highlights: 190 L, 4 Star, Direct Cool, Base Stand Drawer
+		description: Compact and energy-efficient refrigerator with powerful cooling and stylish design. Ideal for small families or bachelors.
+		meta_title: LG 190L Single Door 4 Star Refrigerator with Base Drawer
+		meta_keywords: LG 190L fridge, single door refrigerator, LG 4 star refrigerator
+		meta_desc: Buy LG 190L Direct Cool single door refrigerator with stylish base drawer and 4 Star rating.
+		pro_image: lg-190l.jpg
+		gallery_image: lg-190l-1.jpg, lg-190l-2.jpg
+		stock: 50
+		mrp: 18990
+		selling_price: 16490
+	
+	
+	Product 3:  
+		pro_name: Samsung 253 L 3 Star Inverter Frost-Free Double Door Refrigerator
+		brand: Samsung
+		highlights: 253 L, Digital Inverter, 3 Star, Convertible Freezer
+		description: Efficient refrigerator with digital inverter compressor and convertible freezer for flexible storage.
+		meta_title: Buy Samsung 253L 3 Star Convertible Double Door Refrigerator
+		meta_keywords: Samsung 253L, double door fridge, convertible refrigerator
+		meta_desc: Samsung 253L refrigerator with convertible freezer and inverter compressor.
+		pro_image: samsung-253l.jpg
+		gallery_image: samsung-253l-1.jpg, samsung-253l-2.jpg
+		stock: 40
+		mrp: 31990
+		selling_price: 27990	
+
+
+	Product 4:  
+		pro_name: Samsung 700 L Inverter Frost-Free Side-by-Side Refrigerator
+		brand: Samsung
+		highlights: 700 L, Side-by-Side, Twin Cooling Plus, LED Display
+		description: High-capacity side-by-side refrigerator with twin cooling technology and sleek design.
+		meta_title: Samsung 700L Side-by-Side Inverter Refrigerator
+		meta_keywords: Samsung 700L fridge, side-by-side refrigerator, smart cooling
+		meta_desc: Buy Samsung 700L side-by-side inverter refrigerator with twin cooling and elegant LED panel.
+		pro_image: samsung-700l.jpg
+		gallery_image: samsung-700l-1.jpg, samsung-700l-2.jpg
+		stock: 15
+		mrp: 99990
+		selling_price: 89990
+	
+	Product 5:  
+		pro_name: Whirlpool5 Star Inverter Direct Cool Single Door Refrigerator
+		brand: Whirlpool
+		highlights: 190 L, 5 Star, Insulated Capillary Tech, Honeycomb Lock
+		description: Energy efficient single door refrigerator with fast ice-making and long-lasting cooling.
+		meta_title: Whirlpool 190L 5 Star Single Door Refrigerator
+		meta_keywords: Whirlpool 190L, direct cool fridge, 5 Star
+		meta_desc: Whirlpool 190L single door fridge with 5 Star rating and insulated cooling technology.
+		pro_image: whirlpool-190l.jpg
+		gallery_image: whirlpool-190l-1.jpg, whirlpool-190l-2.jpg
+		stock: 42
+		mrp: 17990
+		selling_price: 15990
+
+
+	aaya thi baki add karvanu
+	
+						3] Washing Machines
+	Product 1:
+		pro_name: LG 7 kg 5-Star Smart Inverter Top Load Washing Machine
+		brand: LG
+		highlights: Smart Inverter Motor, TurboDrum, Auto Pre-wash, Smart Diagnosis
+		description: 7 kg capacity top loader with energy-saving inverter, stainless steel drum, LED display, and Auto Pre-wash feature.
+		meta_title: LG 7 kg 5 Star Smart Inverter Top Load Washer
+		meta_keywords: LG top load washer, smart inverter washing machine India
+		meta_desc: Shop LG 7 kg Smart Inverter top load washing machine with TurboDrum and LED display at best price.
+		pro_image: lg-7kg-inverter.jpg
+		gallery_image: lg‑7kg‑1.jpg, lg‑7kg‑2.jpg, lg‑7kg‑3.jpg
+		stock: 30
+		mrp: 17990
+		selling_price: 14990
+
+	
+	Product 2:  
+		pro_name: LG 6.5 kg 6-Motion Direct Drive Front Load Washing Machine
+		brand: LG
+		highlights: 6-Motion DD, Spa Steam, Smart Diagnosis, Leather Touch Panel
+		description: Front-load model with steam wash, multiple wash motions for gentle yet effective cleaning, smart smart diagnosis, and low vibration.
+		meta_title: LG 6.5 kg Front Load Washing Machine - 6 Motion DD
+		meta_keywords: LG front load, direct drive washing machine India
+		meta_desc: Shop LG 6.5 kg front load washer with Spa Steam and 6 motion direct drive technology.
+		pro_image: lg-6kg-frontload.jpg
+		gallery_image: lg‑6kg‑1.jpg, lg‑6kg‑2.jpg
+		stock: 18
+		mrp: 24990
+		selling_price: 21990
+	
+	Product 3:
+		pro_name: Samsung 8 kg 5-Star EcoBubble Fully-Automatic Top Load Washing Machine	
+		brand: Samsung
+		highlights: EcoBubble Technology, Digital Inverter Motor, Soft Close Lid
+		description: Efficient performance and fabric care with powerful bubbles that dissolve detergent quickly even in cold water.
+		meta_title: Samsung 8 kg 5-Star EcoBubble Top Load Washer
+		meta_keywords: Samsung EcoBubble washer, inverter top load washing machine India
+		meta_desc: Samsung 8 kg EcoBubble top load washer with inverter motor and soft closing lid.
+		pro_image: samsung-8kg-ecobubble.jpg
+		gallery_image: samsung‑8kg‑1.jpg, samsung‑8kg‑2.jpg
+		stock: 30
+		mrp: 19990
+		selling_price: 16990
+		
+	
+	Product 4:  
+		pro_name: Panasonic 7 kg 5-Star Drynamic Spin Fully Automatic Top Load Washing Machine
+		brand: Panasonic
+		highlights: Drynamic Spin, StainMaster, Built-in Heater, MirAIe App
+		description: Equipped with Japanese stain removal tech, water-saving features, built-in heater, and app-based smart control.
+		meta_title: Panasonic 7 kg Drynamic Spin Top Load Washer
+		meta_keywords: Panasonic top load washer, StainMaster washing machine India
+		meta_desc: Panasonic 7 kg Drynamic Spin washing machine with built-in heater and smart features.
+		pro_image: panasonic-7kg-top.jpg
+		gallery_image: panasonic‑7kg‑1.jpg, panasonic‑7kg‑2.jpg
+		stock: 22
+		mrp: 18490
+		selling_price: 15990
+	
+	Product 5:  
+		pro_name: Panasonic 5.5 kg Fully Automatic Front Load Washing Machine
+		brand: Panasonic
+		highlights: Tumble Wash, Steam Care, Drynamic Spin
+		description: Front-load unit offering gentle tumble wash, steam sanitizing, and efficient spin drying.
+		meta_title: Panasonic 5.5 kg Front Load Washing Machine
+		meta_keywords: Panasonic front load washer, 5.5 kg washing machine
+		meta_desc: Buy Panasonic 5.5 kg front load washer with steam care and efficient tumble wash.
+		pro_image: panasonic-5kg-front.jpg
+		gallery_image: panasonic‑5kg‑1.jpg, panasonic‑5kg‑2.jpg
+		stock: 12
+		mrp: 25500
+		selling_price: 21990
+	
+
+
+	
+	5] Cameras
+						1] DSLR Cameras
+	Product 1:
+		pro_name: Canon EOS 90D
+		brand: Canon
+		highlights: 32.5 MP APS-C CMOS, DIGIC 8, 4K30p & Full HD 120p, 10 fps AF-C burst, Vari-angle touchscreen
+		description: Versatile enthusiast DSLR delivering high-res stills, uncropped 4K video, fast burst speed, Dual-Pixel AF, Wi-Fi & Bluetooth. 
+		meta_title: Canon EOS 90D – High-Res APS-C DSLR with 4K Video
+		meta_keywords: Canon EOS 90D, APS-C DSLR, 4K DSLR, Canon 90D camera
+		meta_desc: Shop Canon EOS 90D DSLR with 32.5 MP sensor, uncropped 4K video, fast burst, touchscreen—ideal for enthusiasts.
+		pro_image: canon-90d.jpg
+		gallery_image: canon-90d-1.jpg, canon-90d-2.jpg, canon-90d-3.jpg
+		stock: 10
+		mrp: ₹130000
+		selling_price: ₹115000
+	
+	Product 2:  
+		pro_name: Canon EOS Rebel T8i 850D
+		brand: Canon
+		highlights: 24.1 MP APS-C CMOS, 4K video, Eye-AF, Vari-angle touchscreen
+		description: Entry-level DSLR offering 4K video, intuitive touchscreen, and strong AF—perfect for beginner creators.
+		meta_title: Canon EOS Rebel T8i – Intro DSLR with 4K Video
+		meta_keywords: Canon Rebel T8i, 850D, APS-C DSLR, beginner camera
+		meta_desc: Buy Canon EOS Rebel T8i with 24 MP sensor, eye-detect AF, and 4K video—ideal beginner DSLR.
+		pro_image: canon-t8i.jpg
+		gallery_image: canon-t8i-1.jpg, canon-t8i-2.jpg, canon-t8i-3.jpg
+		stock: 12
+		mrp: ₹95000
+		selling_price: ₹80000
+	
+	Product 3:
+		pro_name: Nikon D7500
+		brand: Nikon
+		highlights: 20.9 MP APS-C CMOS, EXPEED 5, 4K UHD, 8 fps, 51-point AF, Tilting Touchscreen
+		description: Balanced DSLR combining pro-level speed, 4K video, robust body, and long battery. 
+		meta_title: Nikon D7500 – Enthusiast DSLR with 4K and 8 fps Burst
+		meta_keywords: Nikon D7500, APS-C DSLR, 4K Nikon, fast burst camera
+		meta_desc: Shop Nikon D7500 with 20.9 MP sensor, 8 fps continuous shooting, 4K video, and advanced AF.
+		pro_image: nikon-d7500.jpg
+		gallery_image: nikon-d7500-1.jpg, nikon-d7500-2.jpg, nikon-d7500-3.jpg
+		stock: 9
+		mrp: ₹95000
+		selling_price: ₹85000
+
+		
+	Product 4:  
+		pro_name: Nikon D780
+		brand: Nikon
+		highlights: 24.5 MP Full-Frame CMOS, 7 fps, 4K video, Hybrid AF, Dual SD slots
+		description: Hybrid full-frame DSLR offering mirrorless-style live view performance, great for both photos and video creators.
+		meta_title: Nikon D780 – Hybrid Full-Frame DSLR for Still & Video
+		meta_keywords: Nikon D780, full-frame DSLR, mirrorless live view
+		meta_desc: Buy Nikon D780 featuring 24 MP sensor, 4K video, live-view hybrid autofocus, and dual card slots.
+		pro_image: nikon-d780.jpg
+		gallery_image: nikon-d780-1.jpg, nikon-d780-2.jpg, nikon-d780-3.jpg
+		stock: 7
+		mrp: ₹220000
+		selling_price: ₹190000
+
+	
+	Product 5:  					
+		pro_name: Pentax K-1 Mark II
+		brand: Pentax
+		highlights: 36.4 MP Full-Frame CMOS, Pixel Shift, Weather-sealed, Astrotracer
+		description: Full-frame powerhouse with ultra-high resolution and astro capabilities in a robust body—great for landscape and night photography.
+		meta_title: Pentax K-1 Mark II – Full-Frame DSLR with Astrotracer
+		meta_keywords: Pentax K-1 II, full-frame Pentax, Pixel Shift DSLR
+		meta_desc: Buy Pentax K-1 Mark II with 36 MP sensor, Astrotracer, and durable weather-sealed body.
+		pro_image: pentax-k1ii.jpg
+		gallery_image: pentax-k1ii-1.jpg, pentax-k1ii-2.jpg, pentax-k1ii-3.jpg
+		stock: 4
+		mrp: ₹230000
+		selling_price: ₹195000
+	
+						2] Action Cameras
+	Product 1:
+		pro_name: GoPro HERO12
+		brand: GoPro
+		highlights: 5.3K60 Ultra HD video, HyperSmooth 6.0 stabilization, Waterproof up to 33ft, Front and rear LCD screens
+		description: GoPro HERO12 Black offers cinematic 5.3K video with the latest HyperSmooth 6.0 stabilization for professional action shots, even in extreme conditions.
+		meta_title: GoPro HERO12 Black – 5.3K Waterproof Action Camera
+		meta_keywords: GoPro, HERO12, action camera, waterproof, 5.3K, stabilization
+		meta_desc: GoPro HERO12 Black – premium action camera with 5.3K video, HyperSmooth 6.0 stabilization, and waterproof design.
+		pro_image: gopro_hero12_black.jpg
+		gallery_image: gopro_hero12_black_1.jpg, gopro_hero12_black_2.jpg
+		stock: 10
+		mrp: ₹54990
+		selling_price: ₹49990
+	
+	
+	
+	Product 2:  
+		pro_name: GoPro MAX 360
+		brand: GoPro
+		highlights: 360° video capture, Max HyperSmooth, Waterproof 16ft, PowerPano
+		description: Shoot immersive 360° videos and stunning panoramic shots with unmatched stabilization.
+		meta_title: GoPro MAX – 360° Action Camera
+		meta_keywords: GoPro, MAX, 360 camera, panoramic, action
+		meta_desc: GoPro MAX captures immersive 360° video with Max HyperSmooth stabilization.
+		pro_image: gopro_max.jpg
+		gallery_image: gopro_max_1.jpg, gopro_max_2.jpg
+		stock: 12
+		mrp: ₹55990
+		selling_price: ₹50490
+
+
+	Product 3: 
+		pro_name: DJI Osmo Action 4
+		Brand: DJI
+		Highlights: 1/1.3-inch sensor, 4K/120fps recording, 155° ultra-wide FOV, 10-bit color depth, waterproof up to 18m.
+		Description: Designed for extreme sports and underwater shooting, offering crisp, detailed videos and advanced stabilization.
+		Meta Title: DJI Osmo Action 4 – 4K 120fps Action Camera
+		Meta Keywords: DJI Osmo Action 4, 4K Action Camera, Waterproof Camera, Adventure Camera
+		Meta Description: Capture adventures in stunning 4K/120fps with DJI Osmo Action 4. Waterproof, ultra-wide view, and robust stabilization.
+		Product Image: osmo_action_4_main.jpg
+		Gallery Images: osmo_action_4_gallery1.jpg, osmo_action_4_gallery2.jpg
+		Stock: 15
+		MRP: ₹54999
+		Selling Price: ₹52999	
+		
+		
+	Product 4:
+		pro_name: DJI Osmo Pocket 3
+		Brand: DJI
+		Highlights: 1-inch CMOS sensor, 4K/120fps, 3-axis mechanical gimbal stabilization, Compact design.
+		Description: A pocket-sized camera with cinematic video quality and gimbal stabilization, ideal for vloggers and travelers.
+		Meta Title: DJI Osmo Pocket 3 – 4K Gimbal Camera
+		Meta Keywords: DJI Osmo Pocket 3, Gimbal Camera, Pocket Camera, 4K Stabilized Camera
+		Meta Description: Create cinematic videos with DJI Osmo Pocket 3, featuring a 1-inch sensor, gimbal stabilization, and 4K/120fps.
+		Product Image: osmo_pocket_3_main.jpg
+		Gallery Images: osmo_pocket_3_gallery1.jpg, osmo_pocket_3_gallery2.jpg
+		Stock: 10
+		MRP: ₹58999
+		Selling Price: ₹56999	
+
+
+	Product 5:  	
+		pro_name: DJI Action 2 Dual-Screen Combo
+		Brand: DJI
+		Highlights: 4K/120fps, Magnetic modular design, Dual OLED touchscreens, HorizonSteady.
+		Description: Versatile and compact with swappable modules for vlogging and action shooting.
+		Meta Title: DJI Action 2 Dual-Screen Combo – Modular 4K Action Camera
+		Meta Keywords: DJI Action 2, Dual-Screen Action Camera, Modular Camera, Vlogging Camera
+		Meta Description: Experience a modular 4K action camera with dual touchscreens and magnetic design – DJI Action 2 Dual-Screen Combo.
+		Product Image: action_2_dualscreen_main.jpg
+		Gallery Images: action_2_dualscreen_gallery1.jpg, action_2_dualscreen_gallery2.jpg
+		Stock: 16
+		MRP: ₹44999
+		Selling Price: ₹41999	
+	
+						3] Handycam
+	Product 1:
+		pro_name: Canon VIXIA HF R800
+		brand: Canon
+		highlights: Full HD 1080p recording, 57x advanced zoom, lightweight
+		description: A compact and lightweight camcorder with 57x advanced zoom, ideal for family videos and travel vlogging
+		meta_title: Canon VIXIA HF R800 Full HD Handycam
+		meta_keywords: Canon, Handycam, VIXIA HF R800, Full HD camcorder, 57x zoom
+		meta_desc: Canon VIXIA HF R800 offers Full HD video recording with 57x zoom, perfect for travel and everyday use.
+		pro_image: canon_vixia_hf_r800.jpg
+		gallery_image: canon_vixia_hf_r800_gallery1.jpg, canon_vixia_hf_r800_gallery2.jpg
+		stock: 18
+		mrp: ₹29999
+		selling_price: ₹27499	
+
+
+	
+	Product 2:  
+		pro_name: Canon VIXIA HF G50
+		brand: Canon
+		highlights: 4K UHD recording, 20x optical zoom, image stabilization
+		description: Capture professional-quality 4K video with powerful zoom and advanced stabilization.
+		meta_title: Canon VIXIA HF G50 4K Handycam
+		meta_keywords: Canon VIXIA HF G50, 4K camcorder, image stabilization
+		meta_desc: Canon VIXIA HF G50 delivers stunning 4K UHD video with excellent zoom and stability.
+		pro_image: canon_vixia_hf_g50.jpg
+		gallery_image: canon_vixia_hf_g50_gallery1.jpg, canon_vixia_hf_g50_gallery2.jpg
+		stock: 9
+		mrp: ₹80000
+		selling_price: ₹75000	
+	
+	Product 3:  
+		pro_name: Sony Handycam HDR-CX405
+		brand: Sony
+		highlights: Full HD recording, 30x optical zoom, SteadyShot image stabilization.
+		description: Affordable Handycam for everyday shooting with powerful zoom and clear images.
+		meta_title: Sony HDR-CX405 - Full HD Handycam
+		meta_keywords: Sony Handycam, CX405, Full HD camcorder
+		meta_desc: Buy Sony HDR-CX405 Handycam with Full HD recording and 30x zoom.
+		pro_image: sony-hdr-cx405.jpg
+		gallery_image: sony-hdr-cx405-1.jpg, sony-hdr-cx405-2.jpg, sony-hdr-cx405-3.jpg
+		stock: 14
+		mrp: ₹24990
+		selling_price: ₹22990
+	
+	
+	Product 4: 
+		pro_name: Sony Handycam 4K
+		brand: Sony
+		highlights: 4K Ultra HD recording, 1.0” Exmor R CMOS Sensor, manual controls.
+		description: Semi-pro camcorder with 4K quality and manual customization for creators.
+		meta_title: Sony 4K Handycam
+		meta_keywords: Sony Handycam, 4K camcorder
+		meta_desc: Capture stunning 4K video with Sony 4K Handycam for professional results.
+		pro_image: sony-fdr-ax100.jpg
+		gallery_image: sony-fdr-ax100-1.jpg, sony-fdr-ax100-2.jpg, sony-fdr-ax100-3.jpg
+		stock: 15
+		mrp: ₹119990
+		selling_price: ₹109990	
+
+
+	Product 5:  					
+		pro_name: Sony Handycam FDR-AX43
+		brand: Sony
+		highlights: 4K Ultra HD Recording, Balanced Optical SteadyShot, 20x Optical Zoom, ZEISS Lens.
+		description: The FDR-AX43 delivers professional-grade 4K video in a compact, portable form with outstanding stability and ZEISS optics.
+		meta_title: Sony FDR-AX43 4K Handycam with ZEISS Lens
+		meta_keywords: Sony FDR-AX43, 4K Handycam, ZEISS Lens, Optical Zoom, SteadyShot
+		meta_desc: Record crystal-clear 4K videos with Sony FDR-AX43 Handycam, featuring ZEISS optics and advanced stabilization.
+		pro_image: sony_fdr_ax43.jpg
+		gallery_image: sony_fdr_ax43_gallery1.jpg, sony_fdr_ax43_gallery2.jpg
+		stock: 12
+		mrp: ₹78990
+		selling_price: ₹72999
+
+
